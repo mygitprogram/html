@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Inheritance</title>
+</head>
+<body>
+    <h1>Class Inheritance</h1>
+    <div id = "result"></div>
+    <div id = "result1"></div>
+    <script>
+        class car{
+            constructor(brand){
+                this.brand = brand
+            }
+            display1(){
+                return " "+this.brand
+            }
+        }
+        class model extends car{
+            constructor(brand,mod){
+                super(car)
+                this.mod = mod
+            }
+            disp1(){
+                var a = this.display1()
+                return a + this.mod
+            }
+        }
+        var model1 =  new model("Toyato","Camry")
+        document.getElementById("result").innerHTML = "The car brand and model is" + model1.disp1()
+    </script>
+    
+</body>
+</html>

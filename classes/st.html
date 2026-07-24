@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> static methods</title>
+    </head>
+    <body>
+        <script>
+            class student{
+                constructor(name)
+                {
+                    this.name = name
+                }
+                print()
+                {
+                    document.write("the name of the student is",this.name)
+                }
+                static hello(name)
+                {
+                    document.write("<br> hello I am",name)
+                }
+            }
+            std1 =  new student("James")
+            std1.print()
+            student.hello("james")
+        </script>
+    </body>
+</html>

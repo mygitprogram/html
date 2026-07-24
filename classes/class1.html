@@ -1,0 +1,25 @@
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>Static Methods</title>
+    </head>
+    <body>
+        <h1>Static methods</h1>
+        <div id = "result"></div>
+    </body>
+    <script>
+    class myclass{
+        method1(){
+            return "I am not a static method"
+        }
+        static hello(){
+            return " i am a static method"
+        }
+    }
+    obj1 = new myclass()
+    document.getElementById("result").innerHTML =  obj1.method1()
+    document.getElementById("result").innerHTML =  obj1.hello()
+     </script>       
+                 
+    </body>
+</html>
